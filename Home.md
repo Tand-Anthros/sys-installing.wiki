@@ -1,2 +1,6 @@
 - для вывода звука можно использовать wifi audio
 - для подключения микрофона телефона к компьютеру можно использовать wo mic (это так же умеет и wifi audio, но хуже)
+- что бы установить драйвера для nvidia:
+  - `sudo ubuntu-drivers list --gpgpu` (узнать доступные версии)
+  - `sudo ubuntu-drivers install --gpgpu nvidia:535` (--gpgpu нужен только для серверов)
+- выключение ubuntu `sudo shutdown -h now`
