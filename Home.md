@@ -3,4 +3,5 @@
 - что бы установить драйвера для nvidia:
   - `sudo ubuntu-drivers list --gpgpu` (узнать доступные версии)
   - `sudo ubuntu-drivers install --gpgpu nvidia:535` (--gpgpu нужен только для серверов)
+  - `cat /proc/driver/nvidia/version` (если вам нужно проверить текущий драйвер)
 - выключение ubuntu `sudo shutdown -h now`
