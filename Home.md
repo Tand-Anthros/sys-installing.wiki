@@ -8,4 +8,7 @@
 - что бы установить wsl в windows 10 (1809)
   - `dism.exe /online /enable-feature /featurename:Microsoft-Windows-Subsystem-Linux /all /norestart`
   - `dism.exe /online /enable-feature /featurename:VirtualMachinePlatform /all /norestart`
-  - [установите обновление]()
+  - перезапустить систему
+  - [установите обновление](https://github.com/Tand-Anthros/sys-installing/blob/main/wsl_update_x64.msi)
+  - `wsreset -i` (установка microsoft store)
+  - скачиваем нужный дистрибутив linux и пользуемся
