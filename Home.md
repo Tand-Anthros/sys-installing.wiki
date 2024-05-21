@@ -5,3 +5,7 @@
   - `sudo ubuntu-drivers install --gpgpu nvidia:535` (--gpgpu нужен только для серверов)
   - `cat /proc/driver/nvidia/version` (если вам нужно проверить текущий драйвер)
 - выключение ubuntu `sudo shutdown -h now`
+- что бы установить wsl в windows 10 (1809)
+  - `dism.exe /online /enable-feature /featurename:Microsoft-Windows-Subsystem-Linux /all /norestart`
+  - `dism.exe /online /enable-feature /featurename:VirtualMachinePlatform /all /norestart`
+  - [установите обновление]()
